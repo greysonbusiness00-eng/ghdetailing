@@ -557,4 +557,74 @@ html[data-theme="light"] .field textarea{background:#fff;}
 .tw-list button{text-align:left;border:1px solid rgba(122,173,212,.18);background:#08101E;color:#cfe0f2;padding:11px 13px;border-radius:9px;font-size:13.5px;font-weight:500;display:flex;justify-content:space-between;align-items:center;transition:all .2s;}
 .tw-list button .smp{font-size:15px;color:#7f97b6;}
 .tw-list button.on{border-color:var(--sky);background:rgba(122,173,212,.12);color:#fff;}
+
+/* ============================================================
+   Mobile enhancements
+   ============================================================ */
+
+/* Showcase hero text row — replaces the inline grid style */
+.showcase-row{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:end;margin-top:36px;}
+@media (max-width:860px){
+  .showcase-row{grid-template-columns:1fr;gap:22px;}
+}
+
+/* Service preview cards: 2-col at tablet rather than jumping to 1-col */
+@media (min-width:560px) and (max-width:860px){
+  .cards-3{grid-template-columns:repeat(2,1fr);}
+}
+
+/* Hero CTA buttons: stack full-width on very small screens */
+@media (max-width:460px){
+  .hero-actions{flex-direction:column;align-items:stretch;}
+  .hero-actions .btn{justify-content:center;}
+}
+
+/* Hero stats: tighten on small phones */
+@media (max-width:460px){
+  .hero-meta{gap:16px;}
+  .hero-meta .stat b{font-size:26px;}
+}
+
+/* Ensure 44px touch targets */
+.chip{min-height:44px;}
+.social a{min-width:44px;min-height:44px;}
+
+/* Gallery filter chips: horizontal scroll instead of wrapping on mobile */
+@media (max-width:600px){
+  .filter-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:6px;}
+  .filter-row::-webkit-scrollbar{display:none;}
+  .chip{flex-shrink:0;}
+}
+
+/* iOS: prevent viewport zoom on input focus (requires font-size ≥ 16px) */
+@media (max-width:768px){
+  .field input,.field select,.field textarea{font-size:16px;}
+}
+
+/* CTA band: tighter padding on mobile */
+@media (max-width:560px){
+  .cta-band{padding:clamp(24px,6vw,40px) clamp(20px,5vw,40px);}
+}
+
+/* Page header: less padding on mobile */
+@media (max-width:480px){
+  .pagehead{padding-block:clamp(40px,8vw,60px) clamp(24px,5vw,40px);}
+}
+
+/* Footer bottom: center-stack on small screens */
+@media (max-width:480px){
+  .footer-bottom{flex-direction:column;align-items:center;text-align:center;gap:4px;}
+}
+
+/* Contact aside: tighten spacing when stacked */
+@media (max-width:880px){
+  .contact-aside{padding-bottom:6px;}
+}
+
+/* Lightbox: full-screen on mobile */
+@media (max-width:600px){
+  .lightbox{padding:0;}
+  .lightbox-inner{width:100%;border-radius:0;}
+  .lightbox .ba{border-radius:0;aspect-ratio:4/3;}
+}
 .tw-list button.on .smp{color:var(--sky);}

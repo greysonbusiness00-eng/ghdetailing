@@ -48,15 +48,21 @@
       var dragging = false;
       function fromEvent(e) {
         var rect = ba.getBoundingClientRect();
-        var x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+        var x = e.clientX - rect.left;
         setPos(ba, (x / rect.width) * 100);
       }
-      function down(e) { if (e.target.closest(".ba-expand")) return; dragging = true; fromEvent(e); e.preventDefault(); }
+      function down(e) {
+        if (e.target.closest(".ba-expand")) return;
+        dragging = true;
+        ba.setPointerCapture(e.pointerId);
+        fromEvent(e);
+      }
       function move(e) { if (dragging) fromEvent(e); }
-      function up() { dragging = false; }
+      function up(e) { dragging = false; try { ba.releasePointerCapture(e.pointerId); } catch(err) {} }
       ba.addEventListener("pointerdown", down);
-      window.addEventListener("pointermove", move);
-      window.addEventListener("pointerup", up);
+      ba.addEventListener("pointermove", move);
+      ba.addEventListener("pointerup", up);
+      ba.addEventListener("pointercancel", up);
       // keyboard
       ba.setAttribute("tabindex", "0");
       ba.addEventListener("keydown", function (e) {
