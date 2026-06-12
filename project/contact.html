@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-font="oswald">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact &amp; Booking | G&amp;H Detailing</title>
+<meta name="description" content="Request a mobile detailing booking from G&H Detailing. Serving Wilmington, Leland & Wrightsville Beach, NC. We reply within 24 hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Anton&family=Archivo:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script>try{var t=localStorage.getItem('ghTheme')||'dark',f=localStorage.getItem('ghFont')||'oswald';document.documentElement.setAttribute('data-theme',t);document.documentElement.setAttribute('data-font',f);}catch(e){}</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-chip"><img src="assets/logo.jpeg" alt="G&amp;H Detailing logo"></span>
+      <span class="brand-name">G&amp;H Detailing<small>Wilmington · NC</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a class="btn btn-primary nav-cta" href="contact.html">Get a Quote</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="pagehead">
+  <div class="container">
+    <p class="eyebrow">Get a quote</p>
+    <h1>Let's book your detail.</h1>
+    <p class="lead">Fill out the form and we'll get back to you — usually within 24 hours — to confirm timing and pricing for your vehicle.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="contact-grid">
+
+      <aside class="contact-aside reveal">
+        <div class="info-item">
+          <span class="ii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span>
+          <div class="ii"><b>Call or text</b><a href="tel:+19107462254">(910) 746-2254</a></div>
+        </div>
+        <div class="info-item">
+          <span class="ii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <div class="ii"><b>Email</b><a href="mailto:gh.detailing910@gmail.com">gh.detailing910@gmail.com</a></div>
+        </div>
+        <div class="info-item">
+          <span class="ii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div class="ii"><b>Service area</b><span>Wilmington · Leland · Wrightsville Beach &amp; surrounding</span></div>
+        </div>
+        <div class="info-item">
+          <span class="ii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div class="ii"><b>Response time</b><span>We reply within 24 hours</span></div>
+        </div>
+        <div class="info-item">
+          <span class="ii-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <div class="ii"><b>Follow along</b><a href="https://instagram.com/gh.detailing910" target="_blank" rel="noopener">@gh.detailing910</a> <span>· Instagram &amp; TikTok</span></div>
+        </div>
+      </aside>
+
+      <div class="reveal d1">
+        <div class="form-card">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Full name <span class="req">*</span></label>
+                <input id="name" name="name" type="text" required autocomplete="name" placeholder="Jordan Smith">
+                <span class="err">Please enter your name.</span>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
+                <span class="err">Please enter a valid email.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="phone">Phone <span style="color:var(--text-dim);font-weight:500">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(910) 555-0123">
+                <span class="err"></span>
+              </div>
+              <div class="field">
+                <label for="service">Service interested in <span class="req">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="">Choose one…</option>
+                  <option value="Exterior Detail">Exterior Detail — $60</option>
+                  <option value="Interior Detail">Interior Detail — $80</option>
+                  <option value="Exterior + Interior">Exterior + Interior — $120</option>
+                  <option value="Full Detail">Full Detail — $200</option>
+                  <option value="Not sure yet">Not sure yet</option>
+                </select>
+                <span class="err">Please pick a service.</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="vehicle">Vehicle — year, make &amp; model <span class="req">*</span></label>
+              <input id="vehicle" name="vehicle" type="text" required placeholder="2018 Honda Accord">
+              <span class="err">Please tell us about your vehicle.</span>
+            </div>
+
+            <div class="field">
+              <label for="dates">Preferred date range <span style="color:var(--text-dim);font-weight:500">(optional)</span></label>
+              <input id="dates" name="dates" type="text" placeholder="e.g. next weekend, weekday mornings">
+              <span class="err"></span>
+            </div>
+
+            <div class="field">
+              <label for="notes">Additional notes <span style="color:var(--text-dim);font-weight:500">(optional)</span></label>
+              <textarea id="notes" name="notes" placeholder="Anything we should know — heavy pet hair, location details, etc."></textarea>
+              <span class="err"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top:8px">Send Request</button>
+            <p class="form-note" style="margin-top:14px;text-align:center">In the live site this is sent securely to the G&amp;H team. Prefer email? Reach us at <a href="mailto:gh.detailing910@gmail.com" style="color:var(--accent)">gh.detailing910@gmail.com</a>.</p>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div class="success-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h2 style="font-size:30px">Request sent!</h2>
+            <p class="lead" style="margin-inline:auto">We'll be in touch within 24 hours to confirm your booking. Talk soon.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="f-brand">
+        <a class="brand" href="index.html" style="margin-bottom:18px">
+          <span class="brand-chip"><img src="assets/logo.jpeg" alt="G&amp;H Detailing logo"></span>
+          <span class="brand-name">G&amp;H Detailing<small>Mobile detailing</small></span>
+        </a>
+        <p>Professional-grade mobile car detailing brought to your driveway across the Cape Fear coast.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="services.html">Services</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Service area</h4>
+        <div class="footer-links">
+          <span>Wilmington, NC</span><span>Leland, NC</span><span>Wrightsville Beach, NC</span><span>+ surrounding areas</span>
+        </div>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <div class="footer-links">
+          <a href="tel:+19107462254">(910) 746-2254</a>
+          <a href="mailto:gh.detailing910@gmail.com">gh.detailing910@gmail.com</a>
+        </div>
+        <div class="social">
+          <a href="https://instagram.com/gh.detailing910" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://tiktok.com/@gh.detailing910" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.4 1.8 4 4.2 4.2v3.1c-1.4.1-2.8-.3-4.1-1v6.6c0 3.6-2.9 6.1-6.2 5.5-2.6-.5-4.4-2.8-4.3-5.4.1-2.8 2.4-5 5.2-5 .3 0 .6 0 .9.1v3.2c-.3-.1-.6-.2-.9-.2a2.2 2.2 0 0 0 .1 4.4c1.2 0 2.1-.9 2.1-2.2V3h3Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 G&amp;H Detailing. All rights reserved.</span>
+      <span>Mobile detailing · Wilmington · Leland · Wrightsville Beach</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
